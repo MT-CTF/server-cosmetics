@@ -96,6 +96,7 @@ server_cosmetics = {
 				},
 				["normal"] = {"server_cosmetics_crown.png"},
 				["autumn"] = {"server_cosmetics_crown_autumn.png"},
+				["winter"] = {"server_cosmetics_crown_winter.png^[opacity:220"}
 			},
 			party_hat = {
 				_prefix = S("Wear") .. " ",

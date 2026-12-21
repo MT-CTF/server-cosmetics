@@ -5,6 +5,7 @@ minetest.register_entity("server_cosmetics:hat", {
 	physical = false,
 	makes_footstep_sound = false,
 	backface_culling = false,
+	use_texture_alpha = true,
 	shaded = false,
 	static_save = false,
 	pointable = false,
