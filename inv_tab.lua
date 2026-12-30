@@ -189,7 +189,7 @@ sfinv.register_page("server_cosmetics:customize", {
 		end
 
 		for fieldname, info in pairs(fields) do
-			if context[fieldname] then
+			if type(context[fieldname]) == "function" then
 				if not refresh and not context[fieldname](fields, info) then --not context[]() -> not no_refresh_needed()
 					refresh = true
 				end
